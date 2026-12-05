@@ -1,5 +1,5 @@
 {
-  "updated_at": "03.12.2026 22:55:34",
+  "updated_at": "05.12.2026 18:23:55",
   "entries": [
     {
       "name": "Lausbub80",
@@ -19,7 +19,7 @@
     {
       "name": "Gohan9",
       "minuten": 15,
-      "einheiten": 4
+      "einheiten": 5
     },
     {
       "name": "Obstsalat23",
@@ -243,8 +243,8 @@
         },
         {
           "name": "Gohan9",
-          "minuten": 0,
-          "einheiten": 0
+          "minuten": 20,
+          "einheiten": 1
         },
         {
           "name": "Obstsalat23",
