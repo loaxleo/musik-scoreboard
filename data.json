@@ -1,5 +1,5 @@
 {
-  "updated_at": "20.12.2026 22:51:46",
+  "updated_at": "21.12.2026 23:36:06",
   "entries": [
     {
       "name": "Lausbub80",
@@ -13,8 +13,8 @@
     },
     {
       "name": "Drizzt83",
-      "minuten": 365,
-      "einheiten": 23
+      "minuten": 395,
+      "einheiten": 24
     },
     {
       "name": "Gohan9",
@@ -373,8 +373,8 @@
         },
         {
           "name": "Drizzt83",
-          "minuten": 0,
-          "einheiten": 0
+          "minuten": 30,
+          "einheiten": 1
         },
         {
           "name": "Gohan9",
